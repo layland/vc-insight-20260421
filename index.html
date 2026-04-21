@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily VC Insight – 2026-04-21 (Deal-focused)</title>
+  <meta name="description" content="최근 7일 a16z · Accel · General Catalyst · Sequoia · Lightspeed · Khosla 관련 딜 정리 — 스마트폰 OEM 관점 인사이트." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --bg-card: #ffffff;
+      --border: #e8e5df;
+      --border-strong: #d4d0c8;
+      --ink: #1a1a1a;
+      --ink-muted: #5a5a5a;
+      --ink-faint: #8a8a8a;
+      --accent: #c1440e;
+      --accent-soft: #fdf3ee;
+      --tag-bg: #f1efe9;
+      --code-bg: #f5f3ee;
+      --divider: #ebe8e2;
+      --shadow: 0 1px 2px rgba(0,0,0,0.03), 0 0 0 1px rgba(0,0,0,0.03);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "ss01", "ss02", "cv01", "cv11";
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+    /* ---------- Header ---------- */
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 34px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      margin: 0 0 14px;
+    }
+    .meta {
+      color: var(--ink-muted);
+      font-size: 14.5px;
+      margin-bottom: 40px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--divider);
+    }
+    .meta .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+    .meta .row span { display: inline-flex; align-items: center; }
+    .meta .row span + span::before {
+      content: "·";
+      margin-right: 12px;
+      color: var(--ink-faint);
+    }
+    /* ---------- Summary ---------- */
+    .summary {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 56px;
+      box-shadow: var(--shadow);
+    }
+    .summary h2 { margin-top: 0; }
+    /* ---------- Section / Deal Cards ---------- */
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin: 0 0 16px;
+      padding-top: 8px;
+    }
+    section.deal {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    section.deal.reference {
+      background: transparent;
+      border-style: dashed;
+      border-color: var(--border-strong);
+      box-shadow: none;
+    }
+    .deal-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .deal-num {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 13px;
+      color: var(--ink-faint);
+      font-weight: 500;
+    }
+    .deal-name {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .deal-round {
+      font-size: 14px;
+      color: var(--accent);
+      font-weight: 600;
+      background: var(--accent-soft);
+      padding: 2px 10px;
+      border-radius: 6px;
+    }
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .tag {
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: var(--tag-bg);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    /* ---------- Field rows ---------- */
+    .field {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      padding: 12px 0;
+      border-top: 1px solid var(--divider);
+    }
+    .field:first-of-type { border-top: none; padding-top: 4px; }
+    .field dt {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      padding-top: 2px;
+    }
+    .field dd {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+    .field dd ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+    }
+    .field dd ul li { margin-bottom: 6px; }
+    .field dd ul li:last-child { margin-bottom: 0; }
+    strong { font-weight: 600; }
+    /* ---------- Links ---------- */
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 3px;
+      transition: text-decoration-color 0.15s ease, color 0.15s ease;
+    }
+    a:hover {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+    /* ---------- Actions ---------- */
+    .actions {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-top: 40px;
+      box-shadow: var(--shadow);
+    }
+    .actions h2 { margin-top: 0; }
+    .actions .hint {
+      font-size: 14px;
+      color: var(--ink-muted);
+      border-left: 3px solid var(--border-strong);
+      padding-left: 14px;
+      margin: 0 0 24px;
+    }
+    .actions ol {
+      padding-left: 0;
+      list-style: none;
+      counter-reset: act;
+      margin: 0;
+    }
+    .actions ol > li {
+      counter-increment: act;
+      padding: 18px 0;
+      padding-left: 42px;
+      position: relative;
+      border-top: 1px solid var(--divider);
+    }
+    .actions ol > li:first-child { border-top: none; padding-top: 8px; }
+    .actions ol > li::before {
+      content: counter(act);
+      position: absolute;
+      left: 0;
+      top: 18px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+    }
+    .actions ol > li:first-child::before { top: 8px; }
+    .actions h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .actions p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+    /* ---------- Footer ---------- */
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--divider);
+      font-size: 13px;
+      color: var(--ink-faint);
+      line-height: 1.7;
+    }
+    footer strong { color: var(--ink-muted); font-weight: 600; }
+    /* ---------- Arrow ---------- */
+    .arrow {
+      display: inline-block;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      color: var(--accent);
+      margin-right: 4px;
+    }
+    /* ---------- Responsive ---------- */
+    @media (max-width: 640px) {
+      .wrap { padding: 40px 18px 72px; }
+      h1 { font-size: 26px; }
+      .deal-name { font-size: 20px; }
+      section.deal, .summary, .actions { padding: 22px 20px; border-radius: 10px; }
+      .field { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
+      .field dt { font-size: 12px; }
+      .actions ol > li { padding-left: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+
+    <span class="eyebrow">Weekly · Deal-focused</span>
+    <h1>Daily VC Insight – 2026-04-21</h1>
+    <div class="meta">
+      <div><strong>커버리지</strong> — 2026-04-14 ~ 2026-04-21 (최근 7일)</div>
+      <div class="row">
+        <span><strong>대상 VC</strong>&nbsp;&nbsp;a16z · Accel · General Catalyst · Sequoia · Lightspeed · Khosla</span>
+      </div>
+      <div class="row">
+        <span>스마트폰 OEM 전략 · 소싱 관점</span>
+        <span>테스트 실행본</span>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="summary">
+      <h2>이번 주 요약</h2>
+      <p>이번 주 타깃 VC 관련 딜은 미국 중심의 <strong>AI 에이전트 · 개발자/지식 인프라 · AI × 금융 리스크</strong> 3개 축에서 집중 발생했습니다. 특히 Khosla와 Sequoia가 공동 참여한 <a href="https://factory.ai/news/series-c">Factory의 $150M Series C</a>는 &ldquo;AI droids(자율 소프트웨어 엔지니어링 에이전트)&rdquo; 테제에 대한 후반전 베팅이라는 점에서 의미가 크고, a16z는 같은 주에 <a href="https://www.mintlify.com/blog/series-b">Mintlify Series B</a>와 <a href="https://techcrunch.com/2026/04/14/financial-risk-management-platform-pillar-raises-20m-seed-in-round-led-by-a16z/">Pillar Seed</a>를 연달아 리드하며 &ldquo;에이전트가 읽을 수 있는 지식/리스크 레이어&rdquo;로 투자 밴드를 넓혔습니다.</p>
+    </div>
+
+    <!-- Deal 1: Factory -->
+    <section class="deal">
+      <div class="deal-head">
+        <span class="deal-num">01</span>
+        <span class="deal-name">Factory</span>
+        <span class="deal-round">Series C · $150M</span>
+      </div>
+      <div class="tags">
+        <span class="tag">AI 에이전트</span>
+        <span class="tag">개발자 도구</span>
+        <span class="tag">Agentic SWE</span>
+      </div>
+
+      <dl>
+        <div class="field">
+          <dt>라운드</dt>
+          <dd>Series C, $150M · Post-money valuation $1.5B — <a href="https://factory.ai/news/series-c">Factory 공식 발표</a>, <a href="https://techfundingnews.com/factory-ai-150m-series-c-unicorn-ai-agents-developers/">TechFundingNews</a></dd>
+        </div>
+        <div class="field">
+          <dt>리드 · 주요 VC</dt>
+          <dd><strong>Khosla Ventures</strong> 리드. 참여: Sequoia Capital, Insight Partners, Blackstone, Evantic Capital, Abstract Ventures, 20VC, NEA, Mantis VC</dd>
+        </div>
+        <div class="field">
+          <dt>무엇을 하는가</dt>
+          <dd>&ldquo;AI Droids&rdquo;라 부르는 자율 소프트웨어 엔지니어링 에이전트를 기업 개발 파이프라인에 투입해, 티켓 해석·코드 작성·리뷰·배포 전(全) 단계를 에이전트가 실행하도록 만드는 플랫폼. 기업 엔지니어링 팀을 타깃으로 하며, 사람-에이전트 혼합 워크플로우(Collaborative Coding)를 표준화하는 것을 목표로 함 (<a href="https://www.crowdfundinsider.com/2026/04/274335-ai-infrastructure-startup-factory-raises-150m-series-c-led-by-khosla-at-1-5-billion-valuation/">Crowdfund Insider</a>).</dd>
+        </div>
+        <div class="field">
+          <dt>투자 배경 · 논리</dt>
+          <dd>
+            <ul>
+              <li>Khosla는 AI 코드 신뢰성(Theorem 등) · 에이전트 인프라에 일관된 테제 보유. 이번 리드는 &ldquo;코드 생성&rdquo; 다음 단계인 <strong>엔터프라이즈에 실제로 배포되는 에이전트</strong>로 베팅을 이동시키는 시그널.</li>
+              <li>Sequoia는 최근 확장 전략 펀드 $7B를 조성하며 Physical Intelligence, Factory 같은 &ldquo;AI가 일하는 영역(work-on-behalf AI)&rdquo; 포트폴리오를 강화 중 (<a href="https://techcrunch.com/2026/04/16/new-leaders-new-fund-sequoia-has-raised-7b-to-expand-its-ai-bets/">TechCrunch</a>).</li>
+              <li>밸류에이션 $1.5B은 R&amp;D · 글로벌 GTM 확장 재원. 경쟁군(Cognition, Cursor 계열)이 소비자/IDE 레이어에 머무는 반면 Factory는 파이프라인 · 운영 레이어를 지향.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="field">
+          <dt>스마트폰 관점 인사이트</dt>
+          <dd>
+            <ul>
+              <li>모바일 OEM 입장에서 Factory 류 &ldquo;droid&rdquo; 아키텍처는 <strong>on-device agent 실행 환경 설계</strong>에 직접적 참조점. Factory가 설정하는 에이전트 실행·모니터링 표준은 향후 OS 레벨 에이전트 런타임(예: Samsung Galaxy AI 에이전트 프레임워크)의 계약 구조와 충돌·연동 포인트가 됨.</li>
+              <li>OEM SDK(Galaxy, One UI API, Apple FoundationModels 등)가 droid 타입 에이전트에 &ldquo;호출 가능한 툴&rdquo;로 노출되어야 채택 경쟁에서 밀리지 않음 — 즉 <strong>OEM API가 droid의 tool registry에 기본 등재되는지</strong>가 생태계 경쟁의 조용한 지표.</li>
+              <li>엔터프라이즈 모바일 워크플로우(MDM, Knox, Enterprise Browser) 관점에서 &ldquo;코드를 쓰는 에이전트&rdquo;가 아닌 &ldquo;기기를 조작하는 droid&rdquo;로 개념이 확장될 때, 관리·보안 레이어 표준을 선점할 여지 존재.</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Deal 2: Mintlify -->
+    <section class="deal">
+      <div class="deal-head">
+        <span class="deal-num">02</span>
+        <span class="deal-name">Mintlify</span>
+        <span class="deal-round">Series B · $45M</span>
+      </div>
+      <div class="tags">
+        <span class="tag">AI 에이전트</span>
+        <span class="tag">지식 인프라</span>
+        <span class="tag">Docs-for-agents</span>
+      </div>
+
+      <dl>
+        <div class="field">
+          <dt>라운드</dt>
+          <dd>Series B, $45M · Post-money valuation $500M — <a href="https://www.mintlify.com/blog/series-b">Mintlify 공식 블로그</a>, <a href="https://www.builtinsf.com/articles/mintlify-raises-45m-series-b-20260417">Built In SF</a></dd>
+        </div>
+        <div class="field">
+          <dt>리드 · 주요 VC</dt>
+          <dd><strong>Andreessen Horowitz(a16z)</strong>와 <strong>Salesforce Ventures</strong> 공동 리드. 참여: Bain Capital Ventures, Y Combinator, DST Global Rahul Mehta, MVP Ventures, Avra, HubSpot Ventures, TwentyTwo Ventures</dd>
+        </div>
+        <div class="field">
+          <dt>무엇을 하는가</dt>
+          <dd>20,000+ 소프트웨어 팀을 위한 문서/지식 플랫폼. 제품 문서를 &ldquo;사람이 읽는 매뉴얼&rdquo;에서 <strong>&ldquo;AI 에이전트가 호출·이해하는 지식 레이어&rdquo;</strong>로 재정의. ChatGPT · Claude · Gemini 같은 에이전트가 기업 제품 문서를 구조화된 형태로 소비할 수 있게 포맷 · 메타데이터 · 임베딩을 표준화 (<a href="https://www.binance.com/en/square/post/312724523884545">Binance Square 요약</a>).</dd>
+        </div>
+        <div class="field">
+          <dt>투자 배경 · 논리</dt>
+          <dd>
+            <ul>
+              <li>a16z는 &ldquo;에이전트가 읽을 수 있는 웹/문서(agent-readable knowledge)&rdquo; 테마를 관통하는 베팅을 확대 중. Deeptune(RL 환경), Mintlify(지식) 등 <strong>에이전트 학습·참조 인풋 레이어</strong>를 묶어가고 있음 (<a href="https://fortune.com/2026/03/19/andreessen-horowitz-ai-startups-deeptune-series-a/">Fortune on Deeptune</a>).</li>
+              <li>Salesforce Ventures 공동 리드는 Agentforce와의 생태계 정합성 시그널 — 엔터프라이즈 배포 채널을 확보.</li>
+              <li>100M+ 연간 도달 규모, 20K+ 고객사는 실질적 네트워크 효과의 근거.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="field">
+          <dt>스마트폰 관점 인사이트</dt>
+          <dd>
+            <ul>
+              <li>스마트폰 OEM이 제공하는 SDK/API 문서가 <strong>&ldquo;에이전트가 소비 가능한 포맷&rdquo;</strong>으로 재정비되지 않으면, 차세대 모바일 에이전트(Bixby 후속, Apple Intelligence, Perplexity Assistant 등)가 자사 API를 제대로 호출하지 못하는 리스크가 구조화됨.</li>
+              <li>Mintlify가 설정하는 문서 스키마 · 에이전트 쿼리 프로토콜은 향후 <strong>OS-레벨 Action/Intent 카탈로그</strong>(예: Android App Actions, App Intents)의 외부 인터페이스로 확장될 가능성 — 지식 계층 de-facto 표준 후보 모니터링.</li>
+              <li>단말기 셀프 진단 · 사용자 설명(카메라 옵션, 배터리 이슈)도 결국 문서/지식을 에이전트가 소비하는 구조로 이동. <strong>모바일 고객지원 AI의 기반 레이어</strong>로서의 공급자 후보.</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Deal 3: Pillar -->
+    <section class="deal">
+      <div class="deal-head">
+        <span class="deal-num">03</span>
+        <span class="deal-name">Pillar</span>
+        <span class="deal-round">Seed · $20M</span>
+      </div>
+      <div class="tags">
+        <span class="tag">Fintech × AI</span>
+        <span class="tag">원자재 헤징</span>
+        <span class="tag">CFO 오퍼레이션</span>
+      </div>
+
+      <dl>
+        <div class="field">
+          <dt>라운드</dt>
+          <dd>Seed, $20M · 누적 $23M — <a href="https://techcrunch.com/2026/04/14/financial-risk-management-platform-pillar-raises-20m-seed-in-round-led-by-a16z/">TechCrunch</a></dd>
+        </div>
+        <div class="field">
+          <dt>리드 · 주요 VC</dt>
+          <dd><strong>Andreessen Horowitz(a16z)</strong> 리드. 참여: Crucible Capital, Gallery Ventures, Dara Khosrowshahi (Uber CEO, 엔젤)</dd>
+        </div>
+        <div class="field">
+          <dt>무엇을 하는가</dt>
+          <dd>금속, 식품, 항공사 등 <strong>원자재 노출이 큰 기업들의 재무 리스크(가격 · 헤징 · 포지션)</strong>를 관리하는 워크플로우를 AI로 자동화. 아날로그/스프레드시트 중심인 CFO 조직의 리스크 매니지먼트 오퍼레이션을 에이전트 기반으로 옮기는 것이 목표 (<a href="https://techcrunch.com/2026/04/14/financial-risk-management-platform-pillar-raises-20m-seed-in-round-led-by-a16z/">TechCrunch</a>).</dd>
+        </div>
+        <div class="field">
+          <dt>투자 배경 · 논리</dt>
+          <dd>
+            <ul>
+              <li>Seed 단계 $20M은 a16z 평균 seed 티켓($17.6M) 상단 — 도메인 확신 수준 반영.</li>
+              <li>a16z는 &ldquo;AI × 버티컬 금융 오퍼레이션&rdquo; 포트폴리오를 꾸준히 확장(리스크·회계·결제). Pillar는 그중에서도 <strong>원자재 가격 헤징</strong>이라는 매우 좁은 vertical에서 규모 있는 enterprise ACV를 노림.</li>
+              <li>Dara Khosrowshahi 엔젤 참여는 공급망/모빌리티 섹터 고객 접근 채널 확보 신호.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="field">
+          <dt>스마트폰 관점 인사이트</dt>
+          <dd>
+            <ul>
+              <li>스마트폰 OEM 자체에는 직접 접점이 낮은 B2B 버티컬이지만, <strong>부품 조달(메모리 · NAND · 디스플레이 · 카메라 모듈) 헤징 관점</strong>에서는 간접 참고 영역. OEM CFO · SCM 조직이 유사 툴(또는 자체 구축)을 검토할 유인이 커지는 흐름.</li>
+              <li>Pillar의 &ldquo;에이전트 기반 재무 운영&rdquo; UX는, 기업용 모바일 앱/대시보드에서 <strong>음성 · 자연어 기반 재무 alert/실행</strong>이 표준화되는 방향의 참고 사례. 삼성 Knox 생태계 내 엔터프라이즈 앱 포트폴리오 테마 tracking 대상.</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Reference: Fund raises -->
+    <section class="deal reference">
+      <div class="deal-head">
+        <span class="deal-num">참고</span>
+        <span class="deal-name">Sequoia · Accel 펀드 레이즈</span>
+      </div>
+      <p style="margin-top:0; color:var(--ink-muted); font-size:15px;">
+        이번 주는 스타트업 딜뿐 아니라 펀드 단계의 대형 이벤트도 동시에 발생. 투자 의사결정 자체는 아니지만, 향후 4–6분기의 딜 공급 방향을 규정하므로 워치리스트 맥락에서 첨부.
+      </p>
+      <dl>
+        <div class="field">
+          <dt>Sequoia</dt>
+          <dd>Expansion Strategy 펀드 약 <strong>$7B</strong> 조성. 신임 Co-steward Alfred Lin · Pat Grady 체제의 첫 대형 raise. OpenAI · Anthropic · Physical Intelligence · Factory 등 후기 AI 중심 더블다운 예고 (<a href="https://techcrunch.com/2026/04/16/new-leaders-new-fund-sequoia-has-raised-7b-to-expand-its-ai-bets/">TechCrunch</a>, <a href="https://www.bloomberg.com/news/articles/2026-04-16/sequoia-s-new-leaders-raise-about-7-billion-for-firm-s-biggest-bets">Bloomberg</a>).</dd>
+        </div>
+        <div class="field">
+          <dt>Accel</dt>
+          <dd>Leaders Fund $4B + 사이드카 $650M, 합계 약 <strong>$5B</strong>로 AI 후기 단계 집중 (<a href="https://techcrunch.com/2026/04/15/accel-raises-5b-to-back-late-stage-bets/">TechCrunch</a>, <a href="https://theheadandtale.com/fintech-news/accel-raises--5-billion-across-new-funds-to-double-down-on-ai-late-stage-bets/">Head and Tale</a>).</dd>
+        </div>
+      </dl>
+      <p style="margin: 18px 0 0; color: var(--ink-muted); font-size:14.5px;">
+        <span class="arrow">→</span> 두 펀드 모두 <strong>late-stage AI 애플리케이션 레이어</strong>에 편중. Seed/Series A는 a16z · Lightspeed · Khosla가 더 강한 초기 시그널을 내는 구조가 당분간 지속될 가능성.
+      </p>
+    </section>
+
+    <!-- Action points -->
+    <div class="actions">
+      <h2>조용한 소싱 중심 액션 포인트</h2>
+      <p class="hint">PoC · 직접 아웃리치는 하지 않고, 워치리스트 갱신 · 테마 정리 · 인접 지도에만 집중.</p>
+      <ol>
+        <li>
+          <h3>&ldquo;Agent-readable knowledge layer&rdquo; 워치리스트 신설</h3>
+          <p>Mintlify(지식) · Deeptune(학습환경) · Factory(실행환경) 3축으로 묶어 &ldquo;에이전트가 호출하는 인풋/아웃풋 인프라&rdquo; 섹터를 내부 트래킹 시트에 별도 테마로 분리. 2–4주 내 인접 후보(API 문서 · App Intents 생태계 플레이어, 에이전트 툴-레지스트리 스타트업) 3–5곳 매핑.</p>
+        </li>
+        <li>
+          <h3>&ldquo;Enterprise Agent Runtime&rdquo; 표준 변화 모니터링</h3>
+          <p>Factory $150M이 촉발할 가능성이 큰 droid 배포 · 감시 · 보안 표준(관측성 · 권한 · 롤백) 관련 기술 문서 · 표준화 제안(예: OpenAgent spec, MCP 확장)을 4주 단위로 요약. Samsung/Apple의 on-device agent runtime과 충돌 · interop 포인트를 테마 페이지로 정리.</p>
+        </li>
+        <li>
+          <h3>Seed 시그널 중심의 Tier-1 리드 태깅 규칙 정비</h3>
+          <p>이번 주처럼 a16z가 Seed 레벨에서 $20M을 리드한 케이스(Pillar)는 &ldquo;도메인 확신&rdquo; 시그널이 매우 강함. 당사 워치리스트에 <strong>&ldquo;Tier-1 VC가 단독 리드한 $15M+ Seed&rdquo;</strong> 필드를 추가해, 향후 4분기 동안 자동 필터링 가능한 정량 기준으로 운용.</p>
+        </li>
+      </ol>
+    </div>
+
+    <footer>
+      <div><strong>데이터 소스</strong> — TechCrunch, Factory.ai, Mintlify, Crowdfund Insider, Bloomberg, Built In SF, TechFundingNews 등 공개 정보 기반</div>
+      <div style="margin-top: 6px;"><strong>발행</strong> — 2026-04-21 (KST) · 테스트 실행본</div>
+    </footer>
+
+  </main>
+</body>
+</html>
